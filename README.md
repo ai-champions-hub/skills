@@ -4,14 +4,17 @@
   <img src="assets/banner.svg" alt="AI Champions Skill Library" width="100%">
 </p>
 
-**Curated AI skills you can browse, install, and use in Cursor.**
+**Curated AI skills you can browse, install, and use in Claude, Cursor, Codex and more.**
 
 This repo has two surfaces:
 
 - **Browse:** category pages explain what each skill does, when to use it, examples, and sources.
-- **Install:** `skills/<skill-name>/SKILL.md` packages are Cursor-compatible skills with `name` and `description` frontmatter.
+- **Install:** `skills/<skill-name>/` packages carry `name` and `description` frontmatter and work in
+  any agent that reads Agent Skills — Claude Code, Cursor, Codex, Gemini CLI and others. Most are a
+  single `SKILL.md`; some bring their own `references/` and `scripts/`, and those need the whole
+  directory rather than the one file.
 
-Foundations such as Superpowers, GSD, Composio, Deep Research, Nuwa, and the Marketing Skills Bundle are external packages or integrations. They stay as install guides, not local one-file skills.
+Foundations such as Superpowers, GSD, Composio, Deep Research, Nuwa, and the Marketing Skills Bundle are external packages or integrations. They stay as install guides rather than skills kept in this repo.
 
 ---
 
@@ -32,6 +35,23 @@ Cursor should create:
 ```
 
 See [INSTALL.md](INSTALL.md) for all install prompts and manual instructions.
+
+### Install anywhere else
+
+One command, and it asks which agents to install to:
+
+```bash
+npx skills add ai-champions-hub/skills --skill write-spec-prd
+```
+
+It covers Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Zed, Warp, Cline and opencode.
+Add `-g` to install for your user rather than one project, `--skill '*'` for everything here, and
+`--list` to see what is in the repo without installing anything.
+
+Claude Cowork and claude.ai take a `.zip` rather than a folder: zip the skill's directory and
+upload it in Cowork's skills panel, or in claude.ai under Settings → Capabilities → Skills.
+
+Skills that ship a `scripts/` directory need the whole folder, not just `SKILL.md`.
 
 ### Browse the Catalog
 
