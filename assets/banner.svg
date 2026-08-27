@@ -22,7 +22,7 @@
   <text x="60" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#707080">Reusable AI skills in</text>
   <rect x="227" y="196" width="40" height="22" rx="4" fill="#2a2a3e"/>
   <text x="247" y="212" font-family="ui-monospace, monospace" font-size="13" fill="#00d26a" text-anchor="middle">.md</text>
-  <text x="275" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#707080"> load into Cursor, Claude, or ChatGPT in one click.</text>
+  <text x="275" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#707080">— load into Cursor, Claude, or ChatGPT in one click.</text>
 
   <circle cx="720" cy="100" r="60" fill="none" stroke="#1e1e32" stroke-width="1.5"/>
   <circle cx="780" cy="160" r="45" fill="none" stroke="#1e1e32" stroke-width="1.5"/>
