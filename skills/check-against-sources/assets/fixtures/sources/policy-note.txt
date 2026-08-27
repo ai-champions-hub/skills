@@ -1,0 +1,13 @@
+Records Retention and Workstation Security Note (fixture, fictional)
+
+Correspondence held in the shared archive is retained for seven years from the date of filing.
+
+Draft material superseded by a later version is removed from the archive at the next quarterly review.
+
+Workstations lock automatically after ten minutes of inactivity.
+
+Removable storage media are not permitted in the drafting room without written approval from the records officer.
+
+Access logs for the archive are reviewed monthly and retained for two years.
+
+Scanned material is stored in a searchable format so that later retrieval does not depend on the original filename.

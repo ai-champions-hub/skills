@@ -1,0 +1,36 @@
+{
+  "lock_hash": "REPLACE_WITH_THE_HASH_PRINTED_BY_THE_LOCK_COMMAND",
+  "scored_by": "Team lead",
+  "options": [
+    {
+      "name": "Vendor A",
+      "scores": { "implementation_risk": 1, "cost": 4, "integration": 3, "support": 3 },
+      "evidence": {
+        "implementation_risk": "No named implementation manager offered. Both references moved more than three years ago.",
+        "cost": "Quote dated 12 Mar, all three years, renewal increase 3% stated on p.4.",
+        "integration": "Native connector to the first system documented; the second only by CSV import.",
+        "support": "Four-hour response time in the contract, s.7.2."
+      }
+    },
+    {
+      "name": "Vendor B",
+      "scores": { "implementation_risk": 3, "cost": 2, "integration": 4, "support": 2 },
+      "evidence": {
+        "implementation_risk": "Named manager, written switch-over plan with dates, two references at teams of similar size.",
+        "cost": "Quote covers three years. Renewal increase not stated; verbal only.",
+        "integration": "Native connectors for both systems, confirmed by reference call 19 Mar.",
+        "support": "Two-hour response in the contract. No reference had escalated an incident."
+      }
+    },
+    {
+      "name": "Vendor C",
+      "scores": { "implementation_risk": 3, "cost": 3, "integration": 2, "support": 4 },
+      "evidence": {
+        "implementation_risk": "Named manager and switch-over plan; one reference at a team of similar size, one much smaller.",
+        "cost": "Quote covers three years with the renewal increase stated on p.2.",
+        "integration": "Native connector to the first system; the second in beta, one named customer running it.",
+        "support": "One-hour response in the contract and a reference who escalated a full outage in January."
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Known-bad fixture. Routes to GATE with a real role, a real check and a real
+# source, and a checker whose no changes nothing. gate-design.md calls this the
+# overruled gate; tier_check.py must reject it rather than issue a ruling that
+# assures the reader the task waits.
+task: Rewrite the launch announcement email for the 40,000-subscriber list
+requested_by: Campaign Manager
+decided_by: Head of Marketing
+checkable:
+  verdict: mechanical
+  note: Every product claim appears on the approved claims sheet dated 3 August
+reversible:
+  verdict: costly
+  note: A sent email is corrected by a second email to the whole list
+specified:
+  verdict: named
+  note: The approved claims sheet dated 3 August and last quarter's announcement
+blast:
+  verdict: material
+  note: A claim that drifted upward is a correction 40,000 subscribers see
+gate:
+  role: Head of Product Marketing
+  check: every product claim and metric against the approved claims sheet, looking for claims that drifted upward
+  compares_against: the approved claims sheet dated 3 August
+  authority: She can raise concerns, but the send slot is fixed and the email goes out anyway
+stage: [gather, analyse, draft]

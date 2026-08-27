@@ -1,0 +1,90 @@
+# Worked example. Reproduced in SKILL.md and asserted by: rank_conditions.py --verify
+# A four-dentist practice is being asked to approve a second site.
+
+proposal: "Open a second clinic in Elmwood in the second quarter of 2029."
+success_looks_like: "The Elmwood site covers its own operating costs within 14 months and does not reduce chair utilisation at Ridgeway."
+decided_by: "The two owner-partners"
+decide_by_date: "2029-01-15"
+
+# The two sections the ranking cannot supply. Both live here rather than in the rendered
+# markdown so that re-running the script never destroys them.
+position_on_record: >
+  Both partners were hoping this came back clean. One of them has already told the bank the
+  second site is happening in the second quarter, which is why the lease conversation started
+  before this ledger did.
+objection: >
+  C3 has been available since the day the idea was raised. The patient list is already in the
+  practice software and geocoding it is an afternoon, and nobody has run it in four months of
+  discussion. That is the strongest argument against this document: it names nothing the
+  partners could not have found out for themselves, and if the afternoon still does not get
+  spent, the ledger has changed nothing. The second objection is that C5 is carrying the whole
+  residual bet on its own. A competing practice cutting its fees is on the list because it is
+  easy to name, not because it is the largest unknown. Whether two owner-partners can run two
+  sites without one of them going part-time appears nowhere here, and it would end this just
+  as fast.
+
+conditions:
+  - id: C1
+    condition: "A hygienist and an associate dentist can be hired in Elmwood at or below the rate currently paid at Ridgeway."
+    consequence: fatal
+    knowable: now
+    test: "Post both roles at the Ridgeway rate for three weeks and count qualified applicants. Do not use a recruiter's market estimate."
+    cost: days
+    proof: "Named candidates who accepted an interview, not a salary survey."
+    owner: "Practice manager"
+    belief: unsure
+    source: given
+
+  - id: C2
+    condition: "The Elmwood lease can be exited or sublet inside 24 months if the site underperforms."
+    consequence: costly
+    knowable: now
+    test: "Read the draft lease break clause and the assignment clause. Ask the landlord's agent in writing."
+    cost: hours
+    proof: "The clause text, not the agent's verbal assurance."
+    owner: "Owner-partner, with the practice solicitor"
+    belief: unsure
+    source: given
+
+  - id: C3
+    condition: "At least 40 percent of current patients live nearer to Elmwood than to the Ridgeway site."
+    consequence: fatal
+    knowable: now
+    test: "Geocode the existing patient roster against both addresses and count."
+    cost: hours
+    proof: "Counted from the patient list, not estimated from the front desk's impression."
+    owner: "Practice manager"
+    belief: likely
+    source: given
+
+  - id: C4
+    condition: "The practice software licence covers a second location without a per-site uplift."
+    consequence: costly
+    knowable: now
+    test: "Read the licence schedule and get the vendor's answer in writing."
+    cost: weeks
+    proof: "The vendor's written quote for a two-site configuration."
+    owner: "Practice manager"
+    belief: doubt
+    source: assumed
+
+  - id: C5
+    condition: "The two competing practices within a mile of Elmwood do not respond by cutting private fees or extending hours."
+    consequence: fatal
+    knowable: later
+    test: "Watch their published fee lists and opening hours monthly from the day the lease is signed."
+    cost: weeks
+    proof: "Published prices, not a rumour from a supplier rep."
+    owner: "Owner-partner"
+    belief: likely
+    source: assumed
+
+  - id: C6
+    condition: "Elmwood has parking a patient can reach without a paid permit."
+    consequence: minor
+    knowable: now
+    test: "Visit at 9am and at 5pm on a weekday."
+    cost: hours
+    proof: "Two visits, both timed."
+    owner: "Owner-partner"
+    source: given

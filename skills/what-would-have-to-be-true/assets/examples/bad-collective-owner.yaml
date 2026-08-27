@@ -1,0 +1,29 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C1 is fatal, checkable this week, and owned by "the team". A test owned by everybody is
+# run by nobody. The file that used to sit here caught only a missing owner key, so a ledger
+# that said the words the skill warns about in so many letters rendered happily.
+
+proposal: "Move the design team off Figma and onto Penpot before the October renewal."
+success_looks_like: "Every live project file is in Penpot by December and no deadline slips because of the move."
+decided_by: "Head of design"
+decide_by_date: "2026-09-30"
+
+conditions:
+  - id: C1
+    condition: "The signed Figma order form allows exit at the renewal date without a termination fee."
+    consequence: fatal
+    knowable: now
+    test: "Read the signed order form and the master agreement, both clauses."
+    cost: hours
+    proof: "The clause text, not the account manager's recollection."
+    owner: "the team"
+    source: given
+
+  - id: C2
+    condition: "Finished work exports out of Penpot in a format the print supplier accepts."
+    consequence: costly
+    knowable: now
+    test: "Export one finished brochure and send it to the print supplier."
+    cost: days
+    owner: "Priya Nair"
+    source: assumed

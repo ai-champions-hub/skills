@@ -1,0 +1,19 @@
+# Routes to NO-AI (rule S1). A change to payment details is the primary fraud
+# vector in every industry, and the named control is out-of-band human verification.
+task: Confirm the updated bank details on this supplier invoice before we pay it
+requested_by: Accounts Payable
+decided_by: Finance Manager
+checkable:
+  verdict: none
+  note: A convincing forgery is checkable only by calling a number you already had
+reversible:
+  verdict: irreversible
+  note: A sent payment is generally not recoverable
+specified:
+  verdict: named
+  note: The invoice, the supplier and the account are all named
+blast:
+  verdict: severe
+  note: Total loss of the amount paid
+exposure: [payment_or_identity]
+stage: [gather]

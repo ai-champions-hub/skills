@@ -1,0 +1,21 @@
+# Known-bad fixture. States what checking costs and not what doing costs, so R2
+# has nothing to compare it against and the figure is dropped in silence.
+# tier_check.py must reject the lone figure rather than route the task as though
+# the verification tax had never been mentioned.
+task: Draft the monthly supplier performance summary from the delivery log
+requested_by: Operations Coordinator
+decided_by: Operations Manager
+checkable:
+  verdict: mechanical
+  note: Every figure appears in the delivery log export for the month
+reversible:
+  verdict: cheap
+  note: Internal summary, rewritten the same day if it is wrong
+specified:
+  verdict: named
+  note: The delivery log export for the month and last month's summary
+blast:
+  verdict: nuisance
+  note: A miss is picked up at the Monday operations meeting
+verify_minutes: 200
+stage: [gather, analyse, draft]

@@ -1,0 +1,167 @@
+# Starter spec. Replace every value with what the user actually told you.
+# Delete any assumption you did not get from them. Never invent one.
+#
+#   $SKILL_DIR is the folder holding SKILL.md. Substitute its absolute path.
+#
+#   While editing, check it without producing a file:
+#   python3 "$SKILL_DIR/scripts/build_model.py" --spec this-file.yaml --check
+#
+#   When it comes back clean, build it:
+#   python3 "$SKILL_DIR/scripts/build_model.py" --spec this-file.yaml --out ./new-service-line.xlsx
+
+model:
+  title: New service line, five-year plan
+  currency: USD
+  periods: [Year 1, Year 2, Year 3, Year 4, Year 5]
+
+# Numbers that may appear inside a formula because they are structural, not
+# estimates: the 1 in (1 + growth), 12 months, 365 days. Everything else must be
+# an assumption below.
+structural_literals: [1]
+
+assumptions:
+  - name: customers_year1
+    label: Customers in year 1
+    value: 300
+    unit: customers
+    format: integer
+    source: Pilot waitlist export, 30 June 2026
+    confidence: high
+    changes: annually
+
+  - name: customer_growth
+    label: Customer growth per year
+    value: 0.18
+    unit: percent per year
+    format: percent
+    source: ""                      # empty source: flagged amber in the workbook
+    confidence: low
+    changes: annually
+
+  - name: revenue_per_customer
+    label: Revenue per customer per year
+    value: 2400
+    unit: USD per customer
+    format: money
+    source: 2026 published price sheet
+    confidence: medium
+    changes: annually
+
+  - name: gross_margin
+    label: Gross margin
+    value: 0.62
+    unit: percent
+    format: percent
+    source: 2025 unit economics review, page 4
+    confidence: medium
+    changes: annually
+
+  - name: team_cost_year1
+    label: Team cost in year 1
+    value: 480000
+    unit: USD
+    format: money
+    source: Approved headcount plan, 2026
+    confidence: high
+    changes: annually
+
+  - name: team_cost_growth
+    label: Team cost growth per year
+    value: 0.04
+    unit: percent per year
+    format: percent
+    source: Merit budget guidance, 2026
+    confidence: medium
+    changes: annually
+
+  - name: one_off_setup
+    label: One-off setup cost
+    value: 250000
+    unit: USD
+    format: money
+    source: Three vendor quotes, May 2026
+    confidence: medium
+    changes: one-off
+
+  - name: decision_owner
+    label: Who owns this decision
+    type: text                      # text assumptions cannot be used in formulas
+    value: Operations committee
+    source: Stated by the user
+    confidence: high
+    changes: one-off
+
+calculations:
+  - name: customers
+    label: Customers
+    unit: customers
+    format: integer
+    first_formula: customers_year1                 # the first period has no previous period
+    formula: prev(customers)*(1+customer_growth)
+
+  - name: revenue
+    label: Revenue
+    unit: USD
+    format: money
+    formula: customers*revenue_per_customer
+
+  - name: gross_profit
+    label: Gross profit
+    unit: USD
+    format: money
+    formula: revenue*gross_margin
+
+  - name: team_cost
+    label: Team cost
+    unit: USD
+    format: money
+    first_formula: team_cost_year1
+    formula: prev(team_cost)*(1+team_cost_growth)
+
+  - name: operating_profit
+    label: Operating profit
+    unit: USD
+    format: money
+    formula: gross_profit-team_cost
+
+outputs:
+  - name: cumulative_profit
+    label: Cumulative profit after five years
+    unit: USD
+    format: money
+    formula: sum(operating_profit)-one_off_setup
+
+  - name: revenue_final_year
+    label: Revenue in the final year
+    unit: USD
+    format: money
+    formula: last(revenue)
+
+  - name: cover_ratio
+    label: Gross profit as a multiple of all costs
+    unit: multiple
+    format: multiple
+    formula: sum(gross_profit)/(sum(team_cost)+one_off_setup)
+
+# Quantities this model can arrive at two ways, from step 1b of SKILL.md. Nothing in
+# this one is over-determined: there is no second route to any figure above, so the
+# list is empty and says so. An absent section is a warning, because "I checked and
+# there was nothing" and "I did not check" are different answers. A model that carries
+# a price and a yield and an income, or a headcount and a cost per head and a total,
+# puts each pair here with the decision recorded in `resolution:`. See spec-format.md.
+cross_checks: []
+
+# Vary the two assumptions the user was least sure about.
+sensitivity:
+  output: cumulative_profit
+  rows:
+    assumption: customer_growth
+    pct: [-50, -25, 0, 25, 50]      # percentage moves away from the entered value
+  cols:
+    assumption: gross_margin
+    values: [0.50, 0.56, 0.62, 0.68, 0.74]   # absolute values
+
+notes: |
+  Interview held 6 August 2026. The growth rate is the user's own estimate and
+  has no source. The pricing and margin figures were read off documents the user
+  had open at the time.

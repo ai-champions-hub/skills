@@ -1,0 +1,24 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C2 claims to be knowable now but names no test. That is the most common way a
+# condition ledger becomes decorative: everything looks checkable and nothing is.
+
+proposal: "Move the whole team to a four-day week from January."
+success_looks_like: "Output holds within 5 percent and nobody quits over it in the first two quarters."
+
+conditions:
+  - id: C1
+    condition: "Client response times inside 24 hours can be maintained with Friday cover."
+    consequence: fatal
+    knowable: now
+    test: "Run a four-week Friday-cover rota and log every client message against its response time."
+    cost: weeks
+    owner: "Operations lead"
+    source: given
+
+  - id: C2
+    condition: "Morale improves rather than fragmenting between the people who get Friday and the people who cover it."
+    consequence: fatal
+    knowable: now
+    cost: days
+    owner: "Operations lead"
+    source: assumed

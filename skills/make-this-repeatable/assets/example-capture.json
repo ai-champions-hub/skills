@@ -1,0 +1,71 @@
+{
+  "proposed_skill_name": "manager-letter-change-note",
+  "task_line": "Turn a quarter's manager letters into a one-page note of what changed, contradictions first, every claim carrying the manager's own sentence and the letter it came from.",
+  "trigger_phrases": [
+    "can you go through these manager letters and tell me what actually changed",
+    "what changed since last quarter"
+  ],
+  "input_files": [
+    "evals/files/manager-letters-q2/",
+    "evals/files/manager-letters-q1-note.md"
+  ],
+  "output_format": "One page of markdown. Section 1 Contradictions vs last quarter. Section 2 Changes, one row per manager, each row carrying a quoted sentence and the source letter name. Section 3 No change, listing every manager whose letter said nothing new. No evaluative adjective outside a quotation.",
+  "corrections": [
+    {
+      "id": 1,
+      "quote": "no, I need the actual sentence they used, not your summary of it",
+      "where": "immediately after the first draft, which paraphrased all eleven letters",
+      "what_it_did": "Described each manager's position in its own words",
+      "what_was_wanted": "The manager's own sentence, quoted, with the letter it came from",
+      "prohibition": "Never characterise what a manager said without the quoted sentence and the name of the letter it came from.",
+      "repeat": false,
+      "scope": "always",
+      "assertion": "Every statement about what a manager said is followed by a quoted sentence and a named source letter."
+    },
+    {
+      "id": 2,
+      "quote": "you dropped the two that didn't change anything",
+      "where": "second draft, nine of eleven managers present",
+      "what_it_did": "Silently omitted the managers whose letters contained no change",
+      "what_was_wanted": "All eleven managers present, with the unchanged ones named as unchanged",
+      "prohibition": "Never omit a manager because nothing changed; list them under No change so the absence is visible.",
+      "repeat": false,
+      "scope": "always",
+      "assertion": "Every manager in the input folder appears in the output, including a No change section for those with nothing new."
+    },
+    {
+      "id": 3,
+      "quote": "put the contradictions first, that's the whole point of the exercise",
+      "where": "third draft, and again on the fourth when the section came back as Notable items",
+      "what_it_did": "Led with a general summary, then with a Notable items section that was not the same thing",
+      "what_was_wanted": "Contradictions against last quarter as the first section, under that name",
+      "prohibition": "Never lead with a summary; the first section is Contradictions vs last quarter, under that exact heading.",
+      "repeat": true,
+      "scope": "always",
+      "assertion": "The first section of the output is headed Contradictions vs last quarter."
+    },
+    {
+      "id": 4,
+      "quote": "don't tell me it's solid performance, that's their words not yours",
+      "where": "fifth draft",
+      "what_it_did": "Repeated a manager's own characterisation of its performance as if it were a finding",
+      "what_was_wanted": "Evaluative words only inside quotation marks, attributed",
+      "prohibition": "Never restate a manager's characterisation of its own performance outside quotation marks.",
+      "repeat": false,
+      "scope": "always",
+      "assertion": "No evaluative adjective about performance appears outside a quotation."
+    }
+  ],
+  "step_order": [
+    { "step": "List every manager in the input folder before writing anything, so omissions are visible", "asked_twice": false },
+    { "step": "Compare against last quarter's note and write the Contradictions section first", "asked_twice": true },
+    { "step": "Fill the Changes rows, each with a quoted sentence and the source letter", "asked_twice": false },
+    { "step": "Close with No change, naming the managers with nothing new", "asked_twice": false }
+  ],
+  "hand_checks": [
+    "Opened three letters and confirmed the quoted sentences were real",
+    "Checked the Brightwater AUM figure against the January statement"
+  ],
+  "retrospective": "Last quarter four of the letters arrived as scanned PDFs with no text layer, so the quote requirement would have produced either nothing or invented sentences. The skill has to handle a letter it cannot read by naming it as unread rather than skipping it. Two managers also changed their letter format between quarters, so any rule keyed to a heading name would have failed.",
+  "argues_against": "Three of the four corrections are about evidence discipline rather than about manager letters. If the same corrections show up on the next document task, the right artefact is one evidence rule applied across tasks, not a manager-letter skill. Correction 3 is also the only one the user had to make twice, which means it is the ordering that fails, and ordering may be the only part worth writing down."
+}

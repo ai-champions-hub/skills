@@ -1,0 +1,42 @@
+{
+  "decision": "Choose the tool the team will run on for the next three years, replacing the one we have",
+  "decided_by": "Team lead, with budget sign-off",
+  "domain": "tool",
+  "options_already_visible": true,
+  "expected_winner": "Vendor C",
+  "expected_winner_would_lose_if": "the switch-over plan turns out to need more than two weeks of the team's own time, or the renewal increase is not written into the quote",
+  "criteria": [
+    {
+      "id": "implementation_risk",
+      "name": "Implementation risk",
+      "definition": "Likelihood the switch-over completes on schedule without a break in work the team depends on.",
+      "evidence": "A named implementation manager, a written switch-over plan with dates, and two reference calls with teams of similar size who moved in the last 18 months.",
+      "minimum": 2,
+      "swing": 100
+    },
+    {
+      "id": "cost",
+      "name": "Total three-year cost",
+      "definition": "All-in cost including set-up, per-seat fees, and any add-on we would have to buy in year two.",
+      "evidence": "Written quote covering all three years with the per-seat rate and the renewal increase stated in the document.",
+      "minimum": 1,
+      "swing": 60
+    },
+    {
+      "id": "integration",
+      "name": "Integration with existing systems",
+      "definition": "Works with the two systems we already run every day, without anyone re-keying data by hand.",
+      "evidence": "A documented native connector, or a named customer running the same two systems, confirmed on a reference call.",
+      "minimum": 2,
+      "swing": 50
+    },
+    {
+      "id": "support",
+      "name": "Support responsiveness",
+      "definition": "How fast a failure that stops the team working gets a competent human on it.",
+      "evidence": "Contractual response time in the service agreement, plus a reference who has actually escalated an incident.",
+      "minimum": 1,
+      "swing": 40
+    }
+  ]
+}
