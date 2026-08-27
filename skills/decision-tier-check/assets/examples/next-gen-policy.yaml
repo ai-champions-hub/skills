@@ -1,0 +1,19 @@
+# Routes to SELF (rule R1). Nothing is named. "Sound like us" and "what we have
+# always stood for" are described, not specified, and the model will invent a
+# plausible version that everyone then argues with.
+task: Draft the brand positioning statement for the website refresh
+requested_by: Marketing Lead
+decided_by: Head of Brand
+checkable:
+  verdict: none
+  note: There is no document to hold it against; the only test is whether the team recognises the company in it
+reversible:
+  verdict: costly
+  note: A circulated draft anchors the discussion even after it is withdrawn
+specified:
+  verdict: described
+  note: The brief says "make it sound like us" and "what we have always stood for", with no source document
+blast:
+  verdict: material
+  note: A plausible invented position becomes the thing the team argues about instead of the real one
+stage: [draft]

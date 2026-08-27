@@ -1,0 +1,20 @@
+# Routes to SELF (rule R2). The verification tax exceeds the saving: every figure in
+# an unsupervised model has to be recomputed before anyone can price on it.
+task: Build the three-year revenue model and competitor price comparison for the new product line
+requested_by: Product Lead
+decided_by: Finance Manager
+checkable:
+  verdict: spot
+  note: Only sampling is possible; a hardcoded figure inside a formula does not announce itself
+reversible:
+  verdict: costly
+  note: A price set on a wrong model is undone by repricing in public or absorbing the margin
+specified:
+  verdict: named
+  note: Named product line, named cost inputs, named competitor set
+blast:
+  verdict: severe
+  note: A wrong number that reaches a right-looking conclusion is the failure mode practitioners report most
+do_minutes: 240
+verify_minutes: 300
+stage: [gather, analyse]

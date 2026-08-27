@@ -1,0 +1,176 @@
+Humanizer Skill — License
+
+Copyright (c) 2026 Sam Clarvit. All rights reserved except as expressly granted.
+
+Licensed under the Humanizer Skill License 1.0 (a source-available license: free
+to use, including commercially; attribution required; no resale), set out in full
+below, together with the Required Notice and the Additional Disclaimer. The
+numbered terms under "OPERATIVE LICENSE" are the controlling legal agreement; the
+plain-language summary is for convenience only and does not modify them.
+
+
+========================================================================
+PLAIN-LANGUAGE SUMMARY  (convenience only — the operative terms below control)
+========================================================================
+
+  - Free to use, for anything — including commercially. Use this skill to edit
+    your own writing and your organization's writing, whether you are an
+    individual, a single- or multi-family office, an RIA, a fund, an endowment,
+    or any business. You may use it internally even though your work is itself
+    for profit, and you may charge your own clients for services that use it.
+    Modify it and share it, at no charge, freely.
+
+  - Keep the credit (required). The author built this; the credit stays with it.
+    Retain this license and the Required Notice (crediting Sam Clarvit) with
+    every copy and every modified or derived version, kept reasonably visible.
+    Don't remove or hide the attribution, and don't claim it as your own or
+    imply the author endorses you.
+
+  - Don't resell it. You may not sell the skill, charge a fee for access to it,
+    put it behind a paywall, sublicense it for a fee, or offer the skill itself
+    (or a derivative of it) as a paid product or service. Those rights to
+    commercialize the skill are reserved to the author, who may license them
+    separately. (This limits selling the SKILL — not your own business that
+    merely uses it.)
+
+  - This is an editing tool, not a way to conceal AI use. It makes writing
+    sound like the person who signed it. It is not an "AI-detector bypass," it
+    cannot make text undetectable, and it makes no promise about what any
+    detection tool will say. Where the reader, an institution, a regulator, or
+    the law expects disclosure of AI assistance, disclose it. Nothing in this
+    License permits you to misrepresent authorship, and no warranty is given
+    that use of the Software will produce any particular detection outcome.
+
+  - Your drafts go to whatever AI service you run this on. The skill sends
+    nothing anywhere by itself, but the text you paste or attach is processed by
+    the AI provider you are using, under the terms of the account you signed in
+    with. Choose the account, and the material, accordingly.
+
+  - Guidance, not advice. Provided "as is," with no warranty, as editorial
+    support only — not legal, compliance, investment, or tax advice. See the
+    disclaimer below and the "No Warranty; No Liability" section.
+
+
+========================================================================
+REQUIRED NOTICE  (must travel with all copies and derivatives)
+========================================================================
+
+Required Notice: Copyright (c) 2026 Sam Clarvit — "Humanizer" Agent Skill.
+Created by Sam Clarvit. Used under the Humanizer Skill License 1.0. An editing
+aid provided as guidance, not legal, compliance, investment, or tax advice. Not
+a means of concealing AI authorship where disclosure is required or expected.
+
+
+========================================================================
+OPERATIVE LICENSE — Humanizer Skill License 1.0
+========================================================================
+
+1. Definitions.
+   "Software" means the Humanizer Agent Skill provided by the Licensor — its
+   SKILL.md, reference files, assets, examples, and accompanying files — and any
+   modified version of, or derivative work based on, it.
+   "Licensor" means Sam Clarvit, the copyright holder.
+   "You" means the individual or entity exercising rights under this License.
+   "Required Notice" means the text in the "Required Notice" section above.
+
+2. Grant. Subject to the conditions and limitations in Sections 3 and 4, the
+   Licensor grants You a worldwide, royalty-free, non-exclusive license to use,
+   run, copy, modify, and distribute the Software for ANY purpose, including
+   internal and commercial business use. For the avoidance of doubt, an
+   individual, family office, multi-family office, registered investment adviser,
+   fund, endowment, or other business may use the Software to edit its own
+   written material, and may charge for its own advisory, professional, editorial,
+   or other services that make use of the Software.
+
+3. Attribution (required condition). With every copy and every distributed
+   modified or derivative version of the Software, You must retain, and provide to
+   each recipient, (a) the copyright notice above, (b) the Required Notice, and
+   (c) a complete copy of this License. You must keep these reasonably visible,
+   must not remove, obscure, or alter them, must not misrepresent the origin of
+   the Software or claim authorship of it, and must not state or imply that the
+   Licensor endorses You or your use. This condition applies whether You share the
+   Software as-is or as part of a larger work.
+
+4. No resale (commercialization of the Software is reserved). You may NOT, without
+   the Licensor's prior written permission: sell, rent, or lease the Software or a
+   derivative of it; charge a fee for access to it; place it behind a paywall;
+   sublicense it for a fee; or offer the Software — or any product or service whose
+   primary value is the Software or a derivative of it — for a fee or other
+   commercial consideration. All rights to commercially exploit the Software in
+   these ways are reserved to the Licensor, who may license them separately. This
+   Section restricts commercializing the Software itself; it does not restrict the
+   internal use, or the fee-charging business, permitted by Section 2.
+
+5. Reservation of rights. All rights not expressly granted are reserved to the
+   Licensor. This License grants no rights in the Licensor's name or trademarks
+   except as required for the attribution in Section 3.
+
+6. Termination. If You breach Section 3 or Section 4 and do not cure the breach
+   within 30 days after becoming aware of it, your rights under this License
+   terminate automatically. Sections 4, 5, 7, and 8 survive termination. Anyone
+   who received copies or derivatives from You in compliance with this License
+   keeps their rights so long as they remain in compliance.
+
+7. No Warranty; No Liability. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE,"
+   WITHOUT WARRANTY OR CONDITION OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY
+   WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, OR
+   NON-INFRINGEMENT. WITHOUT LIMITING THE FOREGOING, THE LICENSOR MAKES NO
+   REPRESENTATION OR WARRANTY THAT TEXT EDITED WITH THE SOFTWARE WILL RECEIVE ANY
+   PARTICULAR RESULT FROM ANY AI-DETECTION TOOL, WILL BE JUDGED HUMAN-WRITTEN BY
+   ANY READER OR INSTITUTION, OR WILL SATISFY ANY DISCLOSURE, ACADEMIC,
+   PROFESSIONAL, REGULATORY, OR CONTRACTUAL REQUIREMENT. TO THE MAXIMUM EXTENT
+   PERMITTED BY LAW, THE LICENSOR WILL NOT BE LIABLE FOR ANY DAMAGES ARISING OUT OF
+   THIS LICENSE OR THE USE OR NATURE OF THE SOFTWARE, UNDER ANY LEGAL THEORY.
+
+8. Guidance, not advice. See the Additional Disclaimer below, which forms part of
+   the terms on which the Software is provided.
+
+9. Your content and the AI service (your responsibility). The Software is a set of
+   instructions executed by a third-party AI runtime. It transmits nothing on its
+   own, but the drafts, samples, and attachments You provide are processed by
+   whichever AI service You run it on, and are subject to that provider's terms,
+   retention, and data-use policies — which follow the account You authenticate
+   with. Signing in with a personal consumer account means that provider's consumer
+   terms apply to whatever You paste, and not any business or enterprise terms your
+   organization may hold elsewhere. Family letters, investor correspondence, board
+   material, and condolence notes routinely contain confidential and personal
+   information; choose the account, and the material You provide, accordingly. The
+   Licensor does not control, and is not responsible for, any third-party AI
+   service, its retention practices, or its output.
+
+
+========================================================================
+ADDITIONAL DISCLAIMER  (part of the terms; supplements — does not limit — Section 7)
+========================================================================
+
+1. Guidance, not advice. The Software and everything it produces — every diagnosis,
+   revision, and suggestion — are editorial support only. They do NOT constitute
+   legal, compliance, regulatory, investment, financial, tax, accounting, or other
+   professional advice, and create no advisory, fiduciary, or other professional
+   relationship with the author. Whether a particular communication must disclose
+   AI assistance, whether a given letter satisfies a securities, advertising,
+   advisory, or fiduciary requirement, and whether its contents are accurate,
+   remain solely the user's responsibility. All decisions, and their consequences,
+   are the user's. Consult qualified, licensed professionals who know your
+   circumstances before sending anything material.
+
+2. It preserves facts; it does not verify them. The Software is designed not to
+   alter figures, names, dates, or claims. That means it preserves errors with the
+   same fidelity as it preserves everything else, and improved prose around a wrong
+   number makes the wrong number read more credibly. Checking every figure and
+   assertion against its source remains the author's job, always.
+
+3. Not a detector, and not detector evasion. The Software cannot determine whether
+   a text was AI-generated, and must not be used to accuse anyone of AI use.
+   Equally, it is not offered as, and may not be represented as, a means of
+   defeating AI-detection tools or of concealing AI authorship where disclosure is
+   required or expected.
+
+4. Researched material is not the author's advice or representation. The patterns,
+   word lists, era breakdowns, and research citations in the Software were compiled
+   from public and academic sources and are current only as of the dates noted
+   within the files (see sources.md). The tells described are moving targets: models
+   change, vendors tune specific patterns away, and human writing is itself
+   absorbing these patterns. The material may be incomplete, outdated, or
+   inaccurate, and is NOT the author's personal advice, opinion, recommendation, or
+   representation. The author warrants none of it.

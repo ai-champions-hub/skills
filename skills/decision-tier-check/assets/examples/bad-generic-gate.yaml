@@ -1,0 +1,23 @@
+# Known-bad fixture. Routes to GATE but offers "reviews it" as the check.
+# tier_check.py must reject this rather than issue the ruling.
+task: Summarise 30 papers into the literature review section of the grant application
+requested_by: Postdoc
+decided_by: Principal Investigator
+checkable:
+  verdict: spot
+  note: The PI can sample citations but cannot re-read 30 papers
+reversible:
+  verdict: costly
+  note: A submitted application cannot be quietly amended
+specified:
+  verdict: named
+  note: The 30 papers and the funder's structure for the section
+blast:
+  verdict: material
+  note: A misattributed finding in a funded application is a correction to the funder
+gate:
+  role: Principal Investigator
+  check: reviews it
+  compares_against: the papers themselves
+  authority: The PI can send the section back and the submission waits until she signs it off
+stage: [gather, analyse, draft]

@@ -1,0 +1,75 @@
+# The other direction, and it matters as much as the failure cases. This is ordinary,
+# correct work: owners written as job titles and first names, tests that use everyday words
+# like check, ask, get and review, one condition nobody can ever settle. Every row here must
+# be accepted. A validator that refuses honest sentences is a validator people stop running,
+# and its findings then protect nobody. Asserted by rank_conditions.py --verify.
+
+proposal: "Consolidate the four regional stationery suppliers onto one national contract from January."
+success_looks_like: "Twelve months in, the spend per site is at or below last year's and no site has run out of anything it ordered on time."
+decided_by: "Head of finance"
+decide_by_date: "2026-11-20"
+
+position_on_record: >
+  Finance was hoping this came back simple. The consolidation is already named as a saving in
+  next year's budget, which is why the question arrived as how rather than whether.
+objection: >
+  The first test has been sitting there for two years. Somebody could have read the volume
+  commitment in schedule 2 at any point since the agreement was signed, and the fact that
+  nobody has is the most useful thing this ledger says. The rest of it is close to a
+  formality. And the saving that put this on the agenda is not on the ledger at all: the
+  number came from a supplier's own proposal, and no condition here tests whether it survives
+  contact with the four sites' actual order lines.
+
+conditions:
+  - id: C1
+    condition: "The current regional agreements can be ended in January without paying out the remaining term."
+    consequence: fatal
+    knowable: now
+    test: "Read the four supplier agreements and check the notice clause and the volume commitment in schedule 2."
+    cost: hours
+    proof: "The clause text in all four, not the account manager's recollection."
+    owner: "Marcus Vale"
+    belief: unsure
+    source: given
+
+  - id: C2
+    condition: "One national supplier stocks the specialist items two of the sites order every week."
+    consequence: fatal
+    knowable: now
+    test: "Ask the three site managers what they order weekly, and check each line against the national catalogue."
+    cost: days
+    proof: "A line-by-line match, not an assurance that the catalogue is comprehensive."
+    owner: "Procurement lead"
+    belief: unsure
+    source: assumed
+
+  - id: C3
+    condition: "Delivery to the two rural sites stays next-day under a national contract."
+    consequence: costly
+    knowable: now
+    test: "Get the supplier's written answer on next-day coverage for both postcodes."
+    cost: days
+    proof: "The commitment in writing, with the postcodes named in it."
+    owner: "Priya"
+    belief: likely
+    source: assumed
+
+  - id: C4
+    condition: "The site managers order through the new system rather than going back to the local supplier they know."
+    consequence: costly
+    knowable: later
+    test: "Review the first quarter's invoices and count the orders placed outside the contract."
+    cost: months
+    proof: "Counted from the invoices, not from what anyone says in the monthly call."
+    owner: "Procurement lead"
+    belief: doubt
+    source: assumed
+
+  - id: C5
+    condition: "The national supplier does not raise prices at the first renewal now that they hold all four sites."
+    consequence: fatal
+    knowable: never
+    proof: "No observation settles this before you sign."
+    owner: "Head of finance"
+    belief: unsure
+    source: assumed

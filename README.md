@@ -60,12 +60,19 @@ Core frameworks and integrations that you install from their original projects.
 | Write Spec / PRD | Problem statement → full PRD with goals, user stories, and acceptance criteria | [catalog](product-management/write-spec-prd.md) | [SKILL.md](skills/write-spec-prd/SKILL.md) |
 | PRD Critique | Existing PRD → structured feedback with rubric scores and specific fixes | [catalog](product-management/prd-critique.md) | [SKILL.md](skills/prd-critique/SKILL.md) |
 | OKR Coach | Draft or existing OKRs → critique, refinement, and lifecycle management | [catalog](product-management/okr-coach.md) | [SKILL.md](skills/okr-coach/SKILL.md) |
+| Research Brief | Research job worth a deep research run → the brief to paste in, plus criteria for judging what comes back | [catalog](product-management/research-brief.md) | [package](skills/research-brief/) |
+| Run The Research | Question with something riding on it → sourced dossier where every claim carries the words it came from | [catalog](product-management/run-the-research.md) | [package](skills/run-the-research/) |
+| Read This Study | Study, survey or vendor claim → one-page appraisal with the real denominator and a verdict | [catalog](product-management/read-this-study.md) | [package](skills/read-this-study/) |
+| Check Against Sources | Draft plus the sources it cites → claim-by-claim ledger with every surviving claim quoted and located | [catalog](product-management/check-against-sources.md) | [package](skills/check-against-sources/) |
+| Document Contradiction Scan | Two documents that should agree → a located findings table quoting both sides, resolving nothing | [catalog](product-management/document-contradiction-scan.md) | [package](skills/document-contradiction-scan/) |
+| Build Me a Model | Numbers to project forward → a working Excel model with live formulas and a what-if grid | [catalog](product-management/build-me-a-model.md) | [package](skills/build-me-a-model/) |
 
 ### Marketing
 
 | Skill | What it does | Browse | Installable package |
 |-------|-------------|--------|---------------------|
 | LinkedIn Voice Writer | Your voice + a topic → human-sounding LinkedIn posts using proven hook formulas | [catalog](marketing/linkedin-voice-writer.md) | [SKILL.md](skills/linkedin-voice-writer/SKILL.md) |
+| Humanizer | AI-assisted draft → a revision in your voice, with every AI tell named and quoted | [catalog](marketing/humanizer.md) | [package](skills/humanizer/) |
 
 ### Productivity
 
@@ -74,12 +81,20 @@ Core frameworks and integrations that you install from their original projects.
 | Stakeholder Update | Working notes → polished stakeholder-ready status update | [catalog](productivity/stakeholder-update.md) | [SKILL.md](skills/stakeholder-update/SKILL.md) |
 | Meeting Transcript to Notes | Raw transcript → structured notes with decisions, action items, and summary | [catalog](productivity/meeting-transcript-to-notes.md) | [SKILL.md](skills/meeting-transcript-to-notes/SKILL.md) |
 | Pyramid Principle Memo | Topic + arguments → strategic memo using Barbara Minto's Pyramid Principle | [catalog](productivity/pyramid-principle-memo.md) | [SKILL.md](skills/pyramid-principle-memo/SKILL.md) |
+| Handoff | Degraded AI conversation → pasteable block that opens the replacement | [catalog](productivity/handoff.md) | [package](skills/handoff/) |
+| Make This Repeatable | A session you spent correcting → the corrections, quoted, as reusable rules and checks | [catalog](productivity/make-this-repeatable.md) | [package](skills/make-this-repeatable/) |
+| Prompt Doctor | A prompt and the answer it produced → one named failure and the single change that fixes it | [catalog](productivity/prompt-doctor.md) | [package](skills/prompt-doctor/) |
+| Meeting to Artifacts | Transcript or rough meeting notes → follow-up, decisions record, tracker rows and an .ics | [catalog](productivity/meeting-to-artifacts.md) | [package](skills/meeting-to-artifacts/) |
+| Ask My Archive | Folder of documents → searchable offline archive where every answer quotes its source | [catalog](productivity/ask-my-archive.md) | [package](skills/ask-my-archive/) |
+| Spreadsheet Interrogation | Spreadsheet or CSV → figures computed in code, cited cell by cell, with every total reconciled | [catalog](productivity/spreadsheet-interrogation.md) | [package](skills/spreadsheet-interrogation/) |
+| Make Me a Tool | Calculation you rebuild every month → a self-contained calculator colleagues can run themselves | [catalog](productivity/make-me-a-tool.md) | [package](skills/make-me-a-tool/) |
 
 ### Presentations
 
 | Skill | What it does | Browse | Installable package |
 |-------|-------------|--------|---------------------|
 | Frontend Slides | Topic or content → beautiful slide deck as a single HTML file | [catalog](presentations/frontend-slides.md) | [SKILL.md](skills/frontend-slides/SKILL.md) |
+| Dashboard This | Spreadsheet or CSV export → one self-contained HTML dashboard you can email | [catalog](presentations/dashboard-this.md) | [package](skills/dashboard-this/) |
 
 ### Leadership
 
@@ -87,12 +102,21 @@ Core frameworks and integrations that you install from their original projects.
 |-------|-------------|--------|---------------------|
 | Decision Stress-Test | Decision or idea → rigorous challenge against cognitive biases | [catalog](leadership/decision-stress-test.md) | [SKILL.md](skills/decision-stress-test/SKILL.md) |
 | Interview Coach | Interview prep, transcript analysis, and practice drills with STAR/CAR scoring | [catalog](leadership/interview-coach.md) | [SKILL.md](skills/interview-coach/SKILL.md) |
+| What Would Have to Be True | Proposal before you commit → ranked ledger of what must hold, and the one test to run first | [catalog](leadership/what-would-have-to-be-true.md) | [package](skills/what-would-have-to-be-true/) |
+| Red Team | Finished plan, memo or deck → the strongest case against it, ranked by consequence | [catalog](leadership/red-team.md) | [package](skills/red-team/) |
+| Premortem | Decision not yet committed → the account of how it already failed, with dated early warnings and owned actions | [catalog](leadership/premortem.md) | [package](skills/premortem/) |
+| Find the Crux | Argument that keeps rerunning → the factual question and the values trade-off it actually turns on, with no lean | [catalog](leadership/find-the-crux.md) | [package](skills/find-the-crux/) |
+| Scorecard Before You Look | Several options to compare → criteria locked and hashed before any option is scored | [catalog](leadership/scorecard-before-you-look.md) | [package](skills/scorecard-before-you-look/) |
+| What Am I Not Seeing | Question you are about to research → searches built so the evidence against comes back too | [catalog](leadership/what-am-i-not-seeing.md) | [package](skills/what-am-i-not-seeing/) |
+| Decision Tier Check | Task you are thinking of handing to AI → dated ruling on which stages it may enter and who checks the output | [catalog](leadership/decision-tier-check.md) | [package](skills/decision-tier-check/) |
+| Negotiation Prep | A live negotiation → a nine-block prep sheet with their alternative steelmanned, the zone and your walk-away | [catalog](leadership/negotiation-prep.md) | [package](skills/negotiation-prep/) |
 
 ### Design
 
 | Skill | What it does | Browse | Installable package |
 |-------|-------------|--------|---------------------|
 | Figma Review | Figma file → structured design review with comments posted directly into Figma | [catalog](design/figma-review.md) | [SKILL.md](skills/figma-review/SKILL.md) |
+| Explain It Visually | Walkthrough, transcript or SOP → a diagram where every box traces back to something someone said | [catalog](design/explain-it-visually.md) | [package](skills/explain-it-visually/) |
 
 ## External Bundles
 

@@ -1,0 +1,28 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C1 is fatal, checkable this week, and carries no `owner` key at all. That document gets
+# filed, admired, and never acted on. The script refuses to render it rather than printing
+# UNASSIGNED. C2's owner is there only to show that an owner elsewhere does not rescue it.
+# For the other half of the same rule - an owner that is present but names a group, like
+# "the team" - see bad-collective-owner.yaml.
+
+proposal: "Sign the three-year managed-services contract with Northgate in October."
+success_looks_like: "Ticket resolution time is at or below today's twelve months from signature, at or below today's cost."
+
+conditions:
+  - id: C1
+    condition: "The current contract can be terminated without a penalty inside the notice period."
+    consequence: fatal
+    knowable: now
+    test: "Read the termination clause and the notice schedule in the existing agreement."
+    cost: hours
+    proof: "The clause text, not the account manager's recollection."
+    source: given
+
+  - id: C2
+    condition: "Northgate keeps the two named engineers on this account for the first year."
+    consequence: fatal
+    knowable: later
+    test: "Name them in the statement of work and watch the monthly service report."
+    cost: months
+    owner: "Operations lead"
+    source: assumed

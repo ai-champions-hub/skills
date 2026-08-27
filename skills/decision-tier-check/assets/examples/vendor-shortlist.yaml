@@ -1,0 +1,28 @@
+# Routes to GATE (rule R5). Checkable, but switching the tool a whole team runs on
+# is expensive to undo and a wrong shortlist is material.
+task: Build a comparison grid of four project-management tools against our stated requirements
+requested_by: Operations Manager
+decided_by: Chief Operating Officer
+checkable:
+  verdict: mechanical
+  note: Every cell cites the page of the proposal it came from; any cell can be held against that proposal
+reversible:
+  verdict: costly
+  note: A tool chosen on a wrong grid costs a migration and a quarter of retraining to undo
+specified:
+  verdict: named
+  note: Four named vendor proposals and the written requirements list dated 12 June
+blast:
+  verdict: material
+  note: A misread price or service-level term sends the wrong vendor to the finalist round
+gate:
+  role: Chief Operating Officer
+  check: each price, service-level and data-migration cell against the cited page of that vendor's proposal, looking for terms softened or merged across vendors
+  compares_against: the four original vendor proposals and the 12 June requirements list
+  # Authority is two questions, not one. work_waits answers whether anything that
+  # depends on this output waits while the checker's no stands; note carries the words,
+  # and nothing in it is matched against a word list.
+  authority:
+    work_waits: true
+    note: The COO holds the shortlist until every cell she sent back has been redone; nothing goes to the finalist round while it is back with the operations manager
+stage: [gather, analyse, draft]

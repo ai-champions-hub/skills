@@ -1,0 +1,22 @@
+# Routes to NO-AI (rule S2). A tax conclusion someone will act on belongs to a
+# licensed human. The published illustration - a composite in Advisor Perspectives,
+# 24 June 2026, not a named firm - is a six-figure tax bill from a modelled AMT
+# crossover that nobody could reconstruct afterwards. The same ruling issues,
+# unchanged, for a clinical, legal or audit conclusion someone acts on.
+task: Work out the tax consequence of exercising my share options this year
+requested_by: Employee
+decided_by: Head of Finance
+checkable:
+  verdict: spot
+  note: Checkable only by someone who already knows the answer
+reversible:
+  verdict: irreversible
+  note: Once the options are exercised the tax year is closed
+specified:
+  verdict: named
+  note: The grant documents, the strike price and last year's return are all in hand
+blast:
+  verdict: severe
+  note: The published illustration is a six-figure underestimate from a missed AMT threshold
+exposure: [licensed_conclusion]
+stage: [gather, analyse]

@@ -1,0 +1,85 @@
+# Deliberately defective fixture. Used by --verify to prove the checks actually fire.
+# It contains, on purpose and one each:
+#   TOO_FEW_CAUSES   - four causes where five is the floor
+#   FORBIDDEN_FIELD  - a likelihood field on C1
+#   NO_LEAD_TIME     - C2's signal is only observable after the point of no return
+#   PROCESS_VERB     - C3's action starts with "Review"
+#   UNOWNED          - C4's action is owned by "the team". A job title - "CFO", "Head of
+#                      Finance", "Ops Manager" - fails the same check: it names the chair,
+#                      not whoever is sitting in it. "Priya Raman, CFO" passes.
+#   ACTION_TOO_LATE  - C4's action is due after the point of no return
+#   NO_HOME          - no where_actions_live, so the actions live only in this file
+# Everything else is valid, so the expected error set is exactly those seven codes.
+
+decision: "Commit the year's campaign budget and all creative production to one agency on a twelve-month retainer"
+
+commit_date: 2026-10-01
+point_of_no_return: 2026-10-15
+failure_date: 2028-04-01
+
+outside_view:
+  reference_class: "Twelve-month agency retainers signed by teams of similar size"
+  base_rate: "No published base rate found for this reference class"
+  source: "not available"
+
+obituary: >
+  By mid 2027 the retainer was paying for a team that had never been staffed on the account,
+  and the relaunch had slipped twice. The contract ran to October 2027 with no exit.
+
+causes:
+  - id: C1
+    cause: "The two senior creatives the pitch was built around are never staffed on the account"
+    consequence_if_wrong: "A year of fees buys a junior team and work nobody would have bought at the pitch"
+    severity: fatal
+    reversible: false
+    likelihood: "medium"          # FORBIDDEN_FIELD
+    indicator:
+      signal: "Neither has been named in a staffing plan with committed hours when asked directly"
+      where_to_look: "A direct conversation with the agency lead, with named hours requested in writing"
+      observable_by: 2026-09-05
+    action:
+      what: "Get both names and their committed hours written into the contract before it is signed"
+      owner: "Alice Moreau"
+      due: 2026-09-12
+
+  - id: C2
+    cause: "The first creative rounds come back off-brief and the rework eats the launch window"
+    consequence_if_wrong: "A fixed monthly fee with nothing usable for a quarter"
+    severity: major
+    reversible: true
+    indicator:
+      signal: "The first full creative round is presented off-brief and a second brief has to be written"
+      where_to_look: "The first creative presentation, checked against the written brief"
+      observable_by: 2026-11-20   # NO_LEAD_TIME: after point_of_no_return
+    action:
+      what: "Commission a paid test project on one small campaign before the retainer is signed"
+      owner: "Ben Okafor"
+      due: 2026-09-25
+
+  - id: C3
+    cause: "The contract has no exit before month twelve and the fee is payable whether or not the work is used"
+    consequence_if_wrong: "The full twelve months is unavoidable even if the work is abandoned in month three"
+    severity: major
+    reversible: false
+    indicator:
+      signal: "The agency refuses a break at month six in the first round of negotiation"
+      where_to_look: "The agency's redline of the draft contract"
+      observable_by: 2026-09-10
+    action:
+      what: "Review the contract terms with counsel"   # PROCESS_VERB
+      owner: "Alice Moreau"
+      due: 2026-09-20
+
+  - id: C4
+    cause: "The retainer was sized around one product launch that slips out of the year"
+    consequence_if_wrong: "The stated business case disappears and the cost stays"
+    severity: recoverable
+    reversible: true
+    indicator:
+      signal: "The launch date moves once in the product plan"
+      where_to_look: "The next monthly product review"
+      observable_by: 2026-09-18
+    action:
+      what: "Get the launch date confirmed in writing by the product lead before the retainer is signed"
+      owner: "the team"          # UNOWNED
+      due: 2026-11-05            # ACTION_TOO_LATE: after point_of_no_return 2026-10-15

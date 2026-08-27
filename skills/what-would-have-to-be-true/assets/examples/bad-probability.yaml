@@ -1,0 +1,16 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C1 launders a guess into a number. A condition is true or false. A percentage inside
+# one gets quoted in the next meeting as if somebody measured it.
+
+proposal: "Raise list price by 12 percent across the whole book in January."
+success_looks_like: "Revenue is higher twelve months later and fewer than 20 of the 300 accounts have left."
+
+conditions:
+  - id: C1
+    condition: "There is a 70% chance the market absorbs the price rise."
+    consequence: fatal
+    knowable: later
+    test: "Watch renewal rates monthly from January."
+    cost: months
+    owner: "Commercial director"
+    source: assumed

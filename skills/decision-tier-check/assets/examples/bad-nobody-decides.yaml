@@ -1,0 +1,19 @@
+# Known-bad fixture. The decider is "the team", which names nobody.
+# decided_by is printed in every record line; tier_check.py must reject it
+# for the same reason it rejects "a reviewer" as a gate role.
+task: Draft the quarterly update to the leadership team
+requested_by: Programme Manager
+decided_by: the team
+checkable:
+  verdict: mechanical
+  note: Every claim holds against the tracker entry it came from
+reversible:
+  verdict: cheap
+  note: Internal update, rewritten if it is wrong
+specified:
+  verdict: named
+  note: The project tracker entries for the quarter
+blast:
+  verdict: nuisance
+  note: A miss is corrected at the next leadership meeting
+stage: [gather, analyse, draft]

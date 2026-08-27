@@ -1,0 +1,69 @@
+# Copy this to your working directory and fill it in. Do not edit it in place.
+# Every field below is real input to the ranking except `belief`, which is recorded
+# and deliberately excluded from the sort key.
+
+proposal: "One sentence. The thing someone is being asked to approve, with a date."
+success_looks_like: "One sentence. What has to be observably true afterwards for this to have been the right call. Not a feeling. Something someone could check."
+decided_by: "The person who signs. Not the committee."
+# ISO date. Load-bearing: the script checks whether the first test can actually finish
+# before this date and flags the ledger if it cannot. Leave as YYYY-MM-DD to skip the check.
+decide_by_date: "YYYY-MM-DD"
+
+# The two sections the ranking cannot supply. Leave them out on the first run - the position
+# is asked for after the ledger exists, and the objection is easier to write once you have
+# seen the order. The script renders both as TO WRITE and exits 3 until they are here.
+# Fill them in here rather than in the rendered markdown: this file is what survives a re-run.
+# position_on_record: >
+#   What the person who commissioned this was hoping the answer would be. Asked at step 7,
+#   after the ledger existed, so it could not steer the ranking. If there was nobody to ask -
+#   a batch run, a scheduled task - say that here rather than leaving it blank. That is the
+#   honest record, and the document closes properly on it.
+# objection: >
+#   One paragraph the author will not enjoy. A fatal condition they had already dismissed and
+#   why dismissing it was premature; or that the first test has been available for months and
+#   nobody ran it; or that the proposal is the wrong shape and a narrower version needs fewer
+#   fatal conditions. "Consider the risks" is not an objection.
+
+conditions:
+  - id: C1
+    condition: >
+      One statement about the world that must hold. Not about the proposal.
+      Written so that a reasonable person could say whether it is true or false.
+    consequence: fatal        # fatal = proposal dies | costly = survives but worse | minor = absorbed
+    knowable: now             # now = before the decision | later = only after | never = not checkable at all
+    test: >
+      The specific thing someone does. A file to open, a number to count, a person to
+      call, a clause to read, a small version to run. Omit only when knowable is 'never'.
+      A sentence that names none of those - "do more research", "assess the situation" -
+      is rejected with exit code 2.
+    cost: hours               # hours | days | weeks | months
+    proof: "What counts as an answer. Set it at the standard of the most sceptical person in the room."
+    owner: "A named person, not a team."
+    belief: unsure            # optional: likely | unsure | doubt. Recorded, never ranked on.
+                              # No percentages anywhere. A probability written into the
+                              # condition, test or proof is rejected with exit code 2.
+    source: given             # given = the decider stated it | assumed = you inferred it
+
+# Copy the block above once per condition and change the id. Working all seven generators
+# usually gets you seven or more, so expect to do this several times. Only id, condition,
+# consequence, knowable, test and cost are required; proof, owner, belief and source are
+# optional everywhere except that the condition ranked first must name an owner.
+# Two shorter shapes, for reference. Delete both before you run this.
+
+  - id: C2
+    condition: "Something you can settle this week, where being wrong is survivable rather than fatal."
+    consequence: costly
+    knowable: now
+    test: "Read the schedule, or count the list, or make the call. Name which."
+    cost: hours
+    owner: "A named person"
+    source: assumed
+
+  - id: C3
+    condition: "Something no observation could ever settle in advance. It goes in the bet, not in a queue of things to look into."
+    consequence: fatal
+    knowable: never           # a 'never' row carries no test at all - that is what never means
+    proof: "No observation settles this before you commit."
+    owner: "A named person"
+    belief: unsure
+    source: assumed

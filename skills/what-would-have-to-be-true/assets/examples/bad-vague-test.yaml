@@ -1,0 +1,28 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C1's test is a sentence about enquiring that names nothing anyone can open, count or read.
+# It is the shape a real gesture takes: not "do more research" on its own, which any check
+# would catch, but "do more research" with two innocent words attached to it. It used to pass.
+
+proposal: "Move the design team off Figma and onto Penpot before the October renewal."
+success_looks_like: "Every live project file is in Penpot by December and no deadline slips because of the move."
+decided_by: "Head of design"
+decide_by_date: "2026-09-30"
+
+conditions:
+  - id: C1
+    condition: "The signed Figma order form allows exit at the renewal date without a termination fee."
+    consequence: fatal
+    knowable: now
+    test: "Do more research on our contractual position and assess the situation."
+    cost: hours
+    owner: "Priya Nair"
+    source: given
+
+  - id: C2
+    condition: "Finished work exports out of Penpot in a format the print supplier accepts."
+    consequence: costly
+    knowable: now
+    test: "Export one finished brochure and send it to the print supplier."
+    cost: days
+    owner: "Priya Nair"
+    source: assumed

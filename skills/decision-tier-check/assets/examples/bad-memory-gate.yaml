@@ -1,0 +1,24 @@
+# Known-bad fixture. Routes to GATE and offers a gate whose only source is
+# memory. gate-design.md names exactly this as the disqualifying case: a
+# checker holding the AI output and their own recollection is a rubber stamp.
+task: Rewrite the campaign performance summary for the quarterly board pack
+requested_by: Marketing Manager
+decided_by: Head of Marketing
+checkable:
+  verdict: mechanical
+  note: Every figure appears in the quarterly analytics export
+reversible:
+  verdict: costly
+  note: A board pack that circulated with wrong numbers is corrected in front of the board
+specified:
+  verdict: named
+  note: The quarterly analytics export and last quarter's board pack
+blast:
+  verdict: material
+  note: The board sets next quarter's spend on these figures
+gate:
+  role: Head of Marketing
+  check: compares each channel spend and conversion figure against the numbers in the analytics export
+  compares_against: memory
+  authority: The Head of Marketing can send the summary back and the pack waits until she signs it off
+stage: [gather, analyse, draft]

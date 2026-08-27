@@ -1,0 +1,25 @@
+# Deliberate failure case. rank_conditions.py must reject this with exit code 2.
+# C1 is graded knowable now and carries a test-shaped sentence that names nothing anyone
+# can go and look at. That is how a ledger ends up entirely green and entirely unchecked.
+
+proposal: "Replace the current CRM with Harbour across sales and support in March."
+success_looks_like: "Every open opportunity is in Harbour by the end of April and no deal is lost to a migration gap."
+
+conditions:
+  - id: C1
+    condition: "The 40 custom fields in the current CRM have an equivalent in Harbour without a rebuild."
+    consequence: fatal
+    knowable: now
+    test: "Do more research on the market."
+    cost: days
+    owner: "Sales operations lead"
+    source: assumed
+
+  - id: C2
+    condition: "Support can keep first-response time inside four hours through the cutover week."
+    consequence: costly
+    knowable: now
+    test: "Run the cutover on a Saturday with two staffed queues and log every ticket against its first response."
+    cost: weeks
+    owner: "Support lead"
+    source: given

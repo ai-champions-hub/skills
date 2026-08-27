@@ -1,0 +1,79 @@
+# Second worked example. The harder shape: nothing fatal can be settled before you commit.
+# Rendered in references/worked-examples.md.
+
+proposal: "Accept the head of operations offer at Northwind and resign from the current role by 30 September 2028."
+success_looks_like: "Two years in, I am running a function rather than doing the work myself, and I would take the job again knowing what I know then."
+decided_by: "Me. Nobody else signs this."
+decide_by_date: "2028-09-12"
+
+position_on_record: >
+  I want to take it. I had already told two people I was leaving before I wrote any of this
+  down.
+objection: >
+  This ledger flatters itself. Three of its six conditions are fatal, none of them can be
+  settled before the deadline, and so the ranking is doing decorative work: the first test
+  buys a partial signal on C2 and nothing else on this page moves. The honest version of the
+  document is one sentence long - this is a bet, three conditions wide, and I am making it
+  because I want the job. What the ledger is actually good for is that it wrote C5 down, and
+  C5 is the one I have been careful not to think about.
+
+conditions:
+  - id: C1
+    condition: "The role carries real budget authority in practice and not only on the org chart."
+    consequence: fatal
+    knowable: later
+    test: "In the first two months, ask to approve one purchase over 10k and see how many people have to countersign."
+    cost: months
+    proof: "An approval I actually signed, not a description of the process."
+    owner: "Me"
+    belief: unsure
+    source: assumed
+
+  - id: C2
+    condition: "The team of nine does not lose both of its senior engineers within six months of my arrival."
+    consequence: fatal
+    knowable: later
+    test: "Ask each of the two directly, before accepting, how long they expect to stay and what would change that."
+    cost: weeks
+    proof: "Their own words in a conversation I had, not the hiring manager's characterisation."
+    owner: "Me"
+    belief: unsure
+    source: assumed
+
+  - id: C3
+    condition: "The equity grant vests on the schedule described in the interview."
+    consequence: costly
+    knowable: now
+    test: "Read the offer letter and the plan rules. Compare the cliff, the schedule and the leaver provisions against what was said out loud."
+    cost: hours
+    proof: "The clause text."
+    owner: "Me"
+    belief: likely
+    source: given
+
+  - id: C4
+    condition: "The door-to-door commute is under 50 minutes at 8am on a weekday."
+    consequence: costly
+    knowable: now
+    test: "Do the journey twice on a Tuesday and a Thursday."
+    cost: days
+    owner: "Me"
+    source: given
+
+  - id: C5
+    condition: "In three years I still want to be running operations rather than doing the work myself."
+    consequence: fatal
+    knowable: never
+    proof: "No observation settles this in advance."
+    owner: "Me"
+    belief: unsure
+    source: assumed
+
+  - id: C6
+    condition: "The restrictive covenant in the current contract does not cover Northwind."
+    consequence: minor
+    knowable: now
+    test: "Read clause 14 of the current contract and check the named competitor list."
+    cost: hours
+    owner: "Me"
+    source: given

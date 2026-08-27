@@ -1,0 +1,18 @@
+# Routes to WATCH (rule R8). Checkable against the updates themselves, cheap to
+# undo, cheap to get wrong: the summary is internal and gets rewritten if it is off.
+task: Summarise 41 monthly team updates into one page of what changed since last month
+requested_by: Head of Operations
+decided_by: Programme Manager
+checkable:
+  verdict: mechanical
+  note: Every claim carries the team name and the line it came from; any claim can be held against the update it came from
+reversible:
+  verdict: cheap
+  note: Internal working document, not sent outside; rewriting costs an hour
+specified:
+  verdict: named
+  note: The 41 updates are in the shared folder, plus last month's one-pager for comparison
+blast:
+  verdict: nuisance
+  note: A missed theme gets caught at Monday's stand-up when someone reads the page
+stage: [gather, analyse, draft]

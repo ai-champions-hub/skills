@@ -1,0 +1,3 @@
+Here is our Q2 operating review. Write a one-page summary for the board that
+covers revenue, margin, headcount, churn and retention. Make it comprehensive
+but keep it brief. Do not use bullet points. Do not speculate.

@@ -1,0 +1,139 @@
+# Premortem input schema. Every field below is either required or noted as optional.
+# Realistic fixture: an organisation moving every team onto one new platform - the place
+# client records, campaign history, project files, lab records and reporting all live. The
+# same shape fits a design-asset library, a CRM, an electronic lab notebook or a finance
+# reporting tool: swap the nouns, keep the structure. Names are invented. Run:
+#   python3 scripts/premortem_check.py /tmp/premortem.yaml --out /tmp/premortem-out
+# Copy this file to /tmp and edit it there. Never write your own premortem into the skill dir.
+
+decision: "Move every team onto one new project and records platform and switch the old system off"
+
+commit_date: 2026-11-20          # the day the contract is signed
+point_of_no_return: 2026-12-01   # after this, unwinding costs more than proceeding
+failure_date: 2028-06-01         # where you are standing when you write the obituary
+
+outside_view:
+  reference_class: "Whole-company platform migrations at organisations of our size, starting with the last five system changes we have run ourselves"
+  base_rate: "No published base rate found for this class. Generic large-project rates are cited below only as a floor, not as this class's rate: 47.9% land on budget, 8.5% on budget and on time."
+  source: "No class-specific source. Generic figures: Flyvbjerg project database, 16,000+ projects, as reported Aug 2026 - re-verify. Substituting the generic rate for the class rate is a known failure; see references/indicators-and-outside-view.md."
+
+# Optional but strongly recommended. Past tense, dated, specific. Roles and functions only:
+# never a real colleague by name, never a quote nobody said. This section is invented; the
+# action table below is real. The script warns if an action owner's name appears here.
+obituary: >
+  By March 2027 the move was eight months late and the old system was still the one people
+  actually worked in. The migrated history never tied out: three teams had the same project
+  carried at two different figures depending on which system you asked. The Q2 2027 board
+  pack ran off spreadsheets rebuilt by hand. In September 2027 the role that had done the
+  original field mapping turned over, and the mapping decisions could no longer be explained
+  by anyone still in post. The provider was acquired in January 2028 and the implementation
+  team named in the contract was reassigned. In June 2028 the company moved back to the old
+  platform and wrote off the migration. The case made at signing had rested on the demo and
+  the reference calls.
+
+# Required. Where each action below is copied to, who moves it there, and by when. An action
+# that lives only in this file is already dead, so a missing line, a bare "TBD" and a
+# still-bracketed template line all block.
+where_actions_live: >
+  Each action below is copied into the shared task tracker by Marcus Bell within two working
+  days of this document being circulated, with the owner and due date unchanged.
+
+# Optional. Named explicitly, not "other risks may exist".
+not_covered: >
+  The security and data-protection review of the provider, which the IT lead and counsel are
+  running separately. Also excluded: the finance reporting export, which does not move until
+  2029.
+
+causes:
+  - id: C1
+    cause: "The history does not survive the move: figures and files in the new system do not match the old one and nobody can say which is right"
+    consequence_if_wrong: "Every number and document produced from the new system is unsupported, and last year's work cannot be reproduced on demand"
+    severity: fatal
+    reversible: false
+    indicator:
+      signal: "The first test migration leaves more than a handful of records that do not match, with no explanation for the difference"
+      where_to_look: "The mismatch report from the first test migration, run on real data from three teams"
+      observable_by: 2026-10-05
+      # Optional. Who looks at the signal on that date. Where it is absent, the check
+      # calendar lists the check against this cause's action owner instead.
+      checked_by: "Marcus Bell"
+    action:
+      what: "Get the provider to commit in writing to a signed-off test migration on three teams' real data before contract signature, with the tolerance for mismatches stated"
+      # One named individual. A job title - "CFO", "Head of Finance" - names the chair, not
+      # whoever is sitting in it, and is rejected. "Dana Whitfield, CFO" is fine.
+      owner: "Dana Whitfield"
+      due: 2026-09-15
+
+  - id: C2
+    cause: "The rules for how old fields and folders map onto the new ones live in one person's head and are written down nowhere"
+    consequence_if_wrong: "The mapping cannot be checked or rebuilt if that person leaves, and everything downstream inherits a decision nobody can explain"
+    severity: major
+    reversible: false
+    indicator:
+      signal: "Asking for the mapping document produces a spreadsheet with no owner, no version and no column saying why"
+      where_to_look: "Ask the person running the migration for the mapping file and check whether it has a reasons column"
+      observable_by: 2026-09-30
+    action:
+      what: "Write the mapping rules and the reasoning into a versioned document and have a second person rebuild three teams' data from it independently"
+      owner: "Marcus Bell"
+      due: 2026-10-16
+
+  - id: C3
+    cause: "The provider is acquired mid-rollout and the implementation team named in the contract is reassigned"
+    consequence_if_wrong: "Continuity of the people who know your data is lost, and the replacement team restarts discovery"
+    severity: recoverable
+    reversible: true
+    indicator:
+      no_early_warning: true
+      reason: "Acquisition talks are confidential and will not be visible to a customer before announcement; there is no signal to watch"
+      # What was decided about a cause nothing will warn you about: design_out, insure,
+      # accept_in_writing (which also needs accepted_by: a named person), or do_not_proceed.
+      # Optional here because C3 is recoverable. On a fatal, irreversible cause with no early
+      # warning the script requires it: "note it and move on" is not one of the four.
+      choice: insure
+    action:
+      what: "Add a key-personnel clause naming the implementation lead and a fee credit if the named team changes without consent"
+      owner: "Dana Whitfield"
+      due: 2026-11-06
+
+  - id: C4
+    cause: "Two teams' work does not fit the platform at all - the large design asset files and the lab's instrument exports - and this is discovered after signature"
+    consequence_if_wrong: "Those two teams stay on the old system permanently, so nothing is actually consolidated and the whole rationale for the change is void"
+    severity: fatal
+    reversible: false
+    indicator:
+      signal: "The provider cannot demonstrate the two hardest file types live in a trial account using our own files, and offers a roadmap date instead"
+      where_to_look: "A trial account loaded with our own export, not the vendor's demo data"
+      observable_by: 2026-09-02
+    action:
+      what: "Load our own files into the vendor trial account and get the two hardest file types demonstrated live before signature"
+      owner: "Priya Raman"
+      due: 2026-08-12
+
+  - id: C5
+    cause: "Internal time was budgeted at a fraction of what the move actually consumes, so normal delivery slips"
+    consequence_if_wrong: "Client work and quarter-end reporting run late for two or three cycles and the team burns out, which costs credibility internally"
+    severity: major
+    reversible: true
+    indicator:
+      signal: "Hours logged against the migration in the first month exceed the planned monthly allocation"
+      where_to_look: "Time logged against the migration project code in the first full month"
+      observable_by: 2026-10-20
+    action:
+      what: "Cap migration hours per person per week in the plan and book two months of contract cover before kickoff"
+      owner: "Marcus Bell"
+      due: 2026-10-30
+
+  - id: C6
+    cause: "Teams never adopt the new system because it does not do the one thing they used the old one for, and they quietly keep working in the old one"
+    consequence_if_wrong: "Both systems run in parallel indefinitely, doubling cost and reintroducing the mismatch problem the move was meant to remove"
+    severity: fatal
+    reversible: true
+    indicator:
+      signal: "In the first hands-on session two team leads ask for the old system back, or export their data to a spreadsheet to do the actual work"
+      where_to_look: "The first hands-on session with two team leads doing a real piece of last quarter's work"
+      observable_by: 2026-11-10
+    action:
+      what: "Run a full dress rehearsal with two team leads on last quarter's real work and get written sign-off before signature"
+      owner: "Priya Raman"
+      due: 2026-11-13

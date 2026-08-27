@@ -1,0 +1,38 @@
+# Constructed fixture for --verify. Assistant turns are summarised in brackets, not transcribed.
+# A real transcript pasted by a user carries the assistant's actual output. The USER: turns here
+# are written in the shape of real ones; they were not transcribed from a real session.
+
+USER: can you go through these manager letters and tell me what actually changed. there are
+eleven of them in the folder, Q2. I do this every quarter and it takes me most of a Saturday.
+
+ASSISTANT: [produced a one-page summary organised by manager, describing each letter in its
+own words. Nine managers covered.]
+
+USER: no, I need the actual sentence they used, not your summary of it. If Brightwater says
+they cut gross exposure I want the line they wrote, and which letter it came from.
+
+ASSISTANT: [reissued with quoted sentences and letter names.]
+
+USER: you dropped the two that didn't change anything. I need to see that they didn't change,
+that's information too.
+
+ASSISTANT: [added a No change section listing the remaining two.]
+
+USER: put the contradictions first, that's the whole point of the exercise.
+
+ASSISTANT: [moved a Notable items section to the top.]
+
+USER: I said contradictions, not notable items. Contradictions against last quarter, first
+section, before anything else.
+
+ASSISTANT: [restructured with Contradictions vs last quarter as section one.]
+
+USER: and don't tell me it's solid performance, that's their words not yours. If you are going
+to use a word like solid it goes inside the quotation marks or it does not appear.
+
+ASSISTANT: [removed evaluative language outside quotations.]
+
+USER: ok this is close. I opened three of the letters and checked the quotes were real. I also
+checked the AUM number on Brightwater against the January statement because it looked off, and
+it was fine. what changed since last quarter is basically the question I ask every time, so I
+want this to be the same every quarter.

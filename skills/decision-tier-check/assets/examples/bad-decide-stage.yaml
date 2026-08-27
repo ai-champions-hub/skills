@@ -1,0 +1,18 @@
+# Known-bad fixture. Asks the assistant to select the decision.
+# tier_check.py must reject stage 'decide' outright.
+task: Pick which of the three agencies we drop
+requested_by: Head of Growth
+decided_by: Marketing Director
+checkable:
+  verdict: mechanical
+  note: Each agency's spend and delivery record is in the agency tracker
+reversible:
+  verdict: cheap
+  note: Nothing moves until the director acts on it
+specified:
+  verdict: named
+  note: The three agency contracts and the 12-month spend report
+blast:
+  verdict: nuisance
+  note: A weak shortlist is argued with in the room before anything happens
+stage: [gather, analyse, decide]
